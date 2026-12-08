@@ -27,7 +27,7 @@ x-lang's
 
 ## Status
 
-667 specs, all green against x-lang **v0.60.0**, the release `bundle.xon`
+675 specs, all green against x-lang **v0.68.0**, the release `bundle.xon`
 declares — about 1,500 lines of Scheme and 680 of x, across 27 spec files.
 The suite covers the report's expressions and derived forms, `syntax-rules`
 and its hygiene, continuations and `dynamic-wind`, the numeric tower, lists,
